@@ -1,9 +1,11 @@
 ## Project title
-This project focuses on analyzing student academic performance and understanding factors that may affect students’ examination results.
+My first prject
 
 ## Demo Link
 
-Not available yet.
+## Demo Link
+
+GitHub Repository: https://github.com/panhavuth766-tech/
 
 ## Table of Contents
 
