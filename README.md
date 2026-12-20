@@ -1,27 +1,22 @@
-Student Performance Analysis
-
-1. Project Title
-
-Student Performance Analysis
-
+## Project title
 This project focuses on analyzing student academic performance and understanding factors that may affect students’ examination results.
 
-2. Demo Link
+## Demo Link
 
 Not available yet.
 
-3. Table of Contents
+## Table of Contents
 
-* Business Understanding
-* Data Understanding
-* Screenshots of Visualizations/Results
-* Technologies
-* Setup
-* Approach
-* Status
-* Credits
+* [Business Understanding](#business-understanding)
+* [Data Understanding](#data-understanding)
+* [Screenshots of Visualizations/Results](#screenshots-of-visualizationsresults)
+* [Technologies](#technologies)
+* [Setup](#setup)
+* [Approach](#approach)
+* [Status](#status)
+* [Credits](#credits)
 
-4. Business Understanding
+## Business Understanding
 
 Education plays an important role in students’ future success.
 
@@ -34,7 +29,7 @@ The main objectives are:
 * Explore the relationship between study hours and student results.
 * Provide useful insights to improve learning outcomes.
 
-5. Data Understanding
+## Data Understanding
 
 This project will use a student performance dataset.
 
@@ -49,7 +44,7 @@ The dataset may include:
 
 The data will be explored to understand its structure, features, and quality before analysis.
 
-6. Screenshots of Visualizations/Results
+## Screenshots of Visualizations/Results
 
 The following visualizations are planned for this project:
 
@@ -59,7 +54,7 @@ The following visualizations are planned for this project:
 
 Screenshots of the actual results will be added after completing the analysis.
 
-7. Technologies
+## Technologies
 
 The following tools and technologies will be used:
 
@@ -71,7 +66,7 @@ The following tools and technologies will be used:
 * Jupyter Notebook
 * GitHub
 
-8. Setup
+## Setup
 
 To set up this project:
 
@@ -82,7 +77,7 @@ To set up this project:
 5. Open the Jupyter Notebook.
 6. Run the analysis step by step.
 
-9. Approach
+## Approach
 
 This project follows the Data Analysis Lifecycle:
 
@@ -93,18 +88,15 @@ This project follows the Data Analysis Lifecycle:
 5. Share: Create charts and present the findings.
 6. Act: Provide recommendations based on the analysis.
 
-10. Status
+## Status
 
 In Progress
 
 This project is currently in the planning and learning stage. Data analysis and visualizations will be added after the dataset is collected and processed.
 
-11. Credits
+## Credits
 
-Created by: panhavuth766-tech
-
-Purpose: Educational Assignment and Learning Data Analysis.
-
-Tools: Python, Pandas, Matplotlib, Seaborn, and GitHub.
-
-Data Source: To be added when the dataset is selected.
+* Created by: panhavuth766-tech
+* Purpose: Educational Assignment and Learning Data Analysis.
+* Tools: Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook, and GitHub.
+* Data Source: To be added when the dataset is selected.
